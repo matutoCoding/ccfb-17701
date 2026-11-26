@@ -1,0 +1,22 @@
+{
+  "name": "tunnel-lighting-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "隧道入口照明视觉推演系统 (WebGPU + TypeScript)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/test/handcalc.test.js dist-test/test/wgsl.test.js",
+    "test:handcalc": "tsc -p tsconfig.test.json && node dist-test/test/handcalc.test.js",
+    "selftest": "tsc -p tsconfig.test.json && node dist-test/test/handcalc.test.js",
+    "smoke": "tsc -p tsconfig.test.json && node dist-test/test/smoke.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@webgpu/types": "^0.1.51",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
